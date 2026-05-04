@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stronghold Assurance - Final Expense Life Insurance</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🛡️ Stronghold Assurance</h1>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#plans">Plans</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Peace of Mind for Your Loved Ones</h2>
+            <p>Affordable Final Expense Whole Life Insurance for Every American</p>
+            <button class="cta-button" onclick="scrollToContact()">Get a Quote Today</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About Final Expense Insurance</h2>
+            <div class="about-content">
+                <div class="about-box">
+                    <h3>What is Final Expense Insurance?</h3>
+                    <p>Final Expense Whole Life Insurance is a specialized insurance product designed to cover the costs associated with end-of-life expenses. This includes funeral services, burial or cremation costs, medical bills, and other outstanding debts.</p>
+                </div>
+                <div class="about-box">
+                    <h3>Why Choose Stronghold Assurance?</h3>
+                    <p>At Stronghold Assurance, we believe everyone deserves financial protection. We offer affordable, straightforward policies with no medical exams required for most applicants, making it accessible to everyone across the United States.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <h2>Why Choose Our Coverage?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Affordable Premiums</h3>
+                    <p>Low monthly payments starting as low as $10/month, with no hidden fees.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">✅</div>
+                    <h3>No Medical Exam</h3>
+                    <p>Get approved quickly without lengthy medical examinations or complicated paperwork.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">👨‍👩‍👧‍👦</div>
+                    <h3>Lifetime Coverage</h3>
+                    <p>Whole life coverage that stays with you for your entire life, guaranteed.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Fast Approval</h3>
+                    <p>Simple application process with approval in as little as 24 hours.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>Guaranteed Benefits</h3>
+                    <p>Locked-in rates and guaranteed death benefits with no surprise rate increases.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📞</div>
+                    <h3>24/7 Support</h3>
+                    <p>Dedicated customer service team available anytime you need assistance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section id="plans" class="plans">
+        <div class="container">
+            <h2>Our Insurance Plans</h2>
+            <div class="plans-grid">
+                <div class="plan-card">
+                    <h3>Essential Plan</h3>
+                    <p class="price">$5,000 - $15,000</p>
+                    <p class="coverage">Death Benefit</p>
+                    <ul class="plan-features">
+                        <li>✓ Ages 45-85 eligible</li>
+                        <li>✓ Simple approval process</li>
+                        <li>✓ Funeral expense coverage</li>
+                        <li>✓ Rates from $10/month</li>
+                    </ul>
+                    <button class="select-btn" onclick="selectPlan('Essential')">Learn More</button>
+                </div>
+                <div class="plan-card featured">
+                    <div class="badge">Most Popular</div>
+                    <h3>Standard Plan</h3>
+                    <p class="price">$15,000 - $25,000</p>
+                    <p class="coverage">Death Benefit</p>
+                    <ul class="plan-features">
+                        <li>✓ Ages 40-85 eligible</li>
+                        <li>✓ Comprehensive coverage</li>
+                        <li>✓ Includes debt protection</li>
+                        <li>✓ Rates from $15/month</li>
+                    </ul>
+                    <button class="select-btn featured-btn" onclick="selectPlan('Standard')">Learn More</button>
+                </div>
+                <div class="plan-card">
+                    <h3>Premium Plan</h3>
+                    <p class="price">$25,000 - $50,000</p>
+                    <p class="coverage">Death Benefit</p>
+                    <ul class="plan-features">
+                        <li>✓ Ages 30-85 eligible</li>
+                        <li>✓ Complete financial protection</li>
+                        <li>✓ Estate settlement coverage</li>
+                        <li>✓ Rates from $25/month</li>
+                    </ul>
+                    <button class="select-btn" onclick="selectPlan('Premium')">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Apply Online</h4>
+                    <p>Fill out our simple online application form in just 5 minutes.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>Get Approved</h4>
+                    <p>Receive approval notification within 24 hours - no medical exam required.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Choose Your Plan</h4>
+                    <p>Select the coverage amount that best fits your needs.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h4>Start Coverage</h4>
+                    <p>Your coverage begins, and you have peace of mind knowing your family is protected.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            <div class="faq-content">
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>What is a whole life insurance policy?</span>
+                        <span class="toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A whole life insurance policy provides coverage for your entire life with fixed premiums and guaranteed death benefits. Unlike term insurance, it doesn't expire at a certain age.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Do I need a medical exam?</span>
+                        <span class="toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No! For most of our applicants, no medical exam is required. We make the process simple and quick so you can get coverage fast.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>What ages are eligible?</span>
+                        <span class="toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Age eligibility varies by plan. Our Essential Plan covers ages 45-85, Standard Plan covers 40-85, and Premium Plan covers 30-85. We have options for most Americans.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>Can I cancel anytime?</span>
+                        <span class="toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, you can cancel your policy anytime without penalties. We believe in transparency and flexibility for our customers.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>What does final expense insurance cover?</span>
+                        <span class="toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Coverage includes funeral/cremation costs, burial expenses, medical bills, outstanding debts, and other end-of-life expenses. Your beneficiary receives the full death benefit.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question" onclick="toggleFAQ(this)">
+                        <span>How are beneficiaries chosen?</span>
+                        <span class="toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>You choose your beneficiaries during the application process. You can designate family members, friends, or organizations to receive the death benefit.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get Your Free Quote Today</h2>
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="tel" placeholder="Phone Number" required>
+                <select required>
+                    <option value="">Select Your Age Range</option>
+                    <option value="30-40">30-40</option>
+                    <option value="40-50">40-50</option>
+                    <option value="50-60">50-60</option>
+                    <option value="60-70">60-70</option>
+                    <option value="70-85">70-85</option>
+                </select>
+                <select required>
+                    <option value="">Select Coverage Amount</option>
+                    <option value="5000-15000">$5,000 - $15,000</option>
+                    <option value="15000-25000">$15,000 - $25,000</option>
+                    <option value="25000-50000">$25,000 - $50,000</option>
+                </select>
+                <button type="submit" class="submit-btn">Get Free Quote</button>
+            </form>
+            <div class="contact-info">
+                <p>📞 409-934-5662 | 📧 info@strongholdassurance.com</p>
+                <p>Available Monday - Friday, 9 AM - 6 PM EST</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 Stronghold Assurance. All rights reserved. | Privacy Policy | Terms of Service</p>
+            <p>Stronghold Assurance is committed to providing affordable final expense insurance solutions to Americans nationwide.</p>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>✅ Quote Request Received!</h2>
+                <span class="close-modal" onclick="closeModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p class="success-message">Thank you <span id="modalName"></span>!</p>
+                <p>We've successfully received your quote request for final expense insurance.</p>
+                
+                <div class="modal-details">
+                    <div class="detail-item">
+                        <span class="detail-label">📧 Email:</span>
+                        <span class="detail-value" id="modalEmail"></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">📞 Phone:</span>
+                        <span class="detail-value" id="modalPhone"></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">💰 Coverage Amount:</span>
+                        <span class="detail-value" id="modalCoverage"></span>
+                    </div>
+                </div>
+
+                <div class="modal-next-steps">
+                    <h3>What Happens Next?</h3>
+                    <ul>
+                        <li><strong>24 Hours:</strong> Our team will review your request</li>
+                        <li><strong>Contact:</strong> We'll reach out via email or phone with your personalized quote</li>
+                        <li><strong>Options:</strong> We'll explain your coverage options and answer all your questions</li>
+                        <li><strong>Easy Enrollment:</strong> Simple process to get started immediately</li>
+                    </ul>
+                </div>
+
+                <p class="modal-footer-text">If you need immediate assistance, please call us at <strong>409-934-5662</strong></p>
+            </div>
+            <div class="modal-actions">
+                <button class="modal-btn" onclick="closeModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
